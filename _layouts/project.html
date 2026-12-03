@@ -38,3 +38,10 @@ layout: default
     {{ content }}
   </div>
 </article>
+
+<script>
+  // Looping clips stop for visitors who ask for reduced motion; they get controls instead.
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('video[autoplay]').forEach(v => { v.pause(); v.removeAttribute('autoplay'); v.controls = true; });
+  }
+</script>

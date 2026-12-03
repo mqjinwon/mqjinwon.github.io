@@ -292,11 +292,38 @@
 
     ul,
     ol { margin: 0 0 12px 20px; padding-left: 0; }
+
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 24px;
+
+      figure { margin: 0; }
+
+      video {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        border-radius: 8px;
+        background: var(--color-raised);
+      }
+
+      figcaption {
+        margin-top: 8px;
+        font-size: 13px;
+        color: var(--color-text-secondary);
+      }
+    }
+
+    .video-grid + .caption { margin-top: 12px; }
   }
 }
 
 @media (max-width: 640px) {
   .project-grid { grid-template-columns: 1fr; }
+
+  .project-detail-body .video-grid { grid-template-columns: 1fr; }
 
   .pub-item {
     gap: 12px;

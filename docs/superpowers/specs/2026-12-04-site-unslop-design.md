@@ -64,10 +64,10 @@ Philosophy source: https://github.com/heydamir/unslop (CC BY 4.0, Damir Sokolovs
 - `_config.yml` `url` -> `https://mqjinwon.com` (GitHub Pages CNAME is mqjinwon.com). Blog link -> `/blogs/`, same tab (call).
 - `docs/` added to `exclude`.
 
-## Open questions (user)
+## Resolved questions
 
-1. Publication "드론봇챌린지 2024: ...지하 자율정찰 기술 연구" says venue 드론봇챌린지 2024. News says the same title won 우수포스터상 at 국방로봇학회 제4회 학술대회. Which venue is right?
-2. PR #1 added the homepage sentence so Google OAuth review sees a privacy link on the homepage. A footer `Privacy` link keeps that. Is a footer link acceptable?
+1. 드론봇챌린지 2024 paper: both venues are true. The pub keeps venue 드론봇챌린지 2024. The poster award at 국방로봇학회 stays in News and Awards.
+2. Homepage privacy link: not required unless the Google OAuth app is in (or will go through) verification. Default: keep one muted `Privacy` word in the footer. The `/privacy/` page stays.
 
 ## Left to the builder
 

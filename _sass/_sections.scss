@@ -275,6 +275,21 @@
 
     p { margin-bottom: 12px; }
 
+    .caption {
+      margin: 24px 0 32px;
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--color-muted);
+
+      img {
+        display: block;
+        max-width: 100%;
+        margin-bottom: 8px;
+        border-radius: 8px;
+        box-shadow: 0 0 0 1px var(--color-border);
+      }
+    }
+
     ul,
     ol { margin: 0 0 12px 20px; padding-left: 0; }
   }

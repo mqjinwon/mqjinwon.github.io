@@ -1,3 +1,18 @@
+- title: "1족 구동 상실과 관절 관측 유지·고정 조건에 대응하는 사족보행 로봇의 고장 혼합 강화학습 보행 제어"
+  authors: "**김진원**, 박찬우, 이정범*"
+  venue: "J. Military Robotics Society 2026"
+  year: 2026
+  month: 9
+  sort_key: 202609
+  type: domestic
+  thumb: "/assets/img/pub/jmrs2026.jpg"
+  links:
+    paper: "https://drive.google.com/file/d/10NrF4_E2B6ElrlJkU_043L52fEDQXE7Q/preview"
+    video: ""
+    code: ""
+    project: "/projects/2026-fault-tolerant-locomotion/"
+  hidden: false
+
 - title: "자연어 경로 지시와 시각-언어 모델 기반 상황 인지를 결합한 도심형 로봇 자율주행 시스템"
   authors: "김민제, 박경태, **김진원***"
   venue: "KROC 2026"

@@ -1,10 +1,22 @@
+- date: "2026.09"
+  hidden: false
+  text: "Paper accepted at **J. Military Robotics Society**: [Failure-mixed RL for quadruped locomotion under whole-leg actuation loss](/projects/2026-fault-tolerant-locomotion/)."
+
 - date: "2026.02"
   hidden: false
   text: "Paper accepted at **KROC 2026**: Urban autonomous robot navigation via natural-language route instructions and VLM-based situation understanding (corresponding author)."
 
+- date: "2026.01"
+  hidden: false
+  text: "Became Director of the **Robot Lab** at KRM."
+
 - date: "2025.11"
   hidden: false
   text: "Paper accepted at **ICCAS 2025**: ATBT, Adaptive Topological Map-Based Behavior Tree for Quadruped Robots (corresponding author)."
+
+- date: "2025.09"
+  hidden: false
+  text: "Started a Ph.D. in Computer Science and Engineering at **Korea University**."
 
 - date: "2024.11"
   hidden: false

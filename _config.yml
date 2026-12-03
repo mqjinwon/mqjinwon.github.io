@@ -6,11 +6,11 @@ baseurl: ""
 # Author
 author:
   name:        "Jinwon Kim"
-  title:       "Research Engineer"
+  title:       "Director of the Robot Lab"
   institution: "Korea Robot Manufacturing"
   location:    "Seoul, South Korea"
   email:       "mqjinwon@gmail.com"
-  bio:         "I am a Research Engineer and Team Lead of the Robot Intelligence Team at [Korea Robot Manufacturing (KRM)](https://www.krm.co.kr/). I build **autonomous navigation** and AI systems for **quadruped robots**. I received my M.S. in Robotics from KAIST (2023) at the [SGVR lab](https://sgvr.kaist.ac.kr/) under Prof. Sung-Eui Yoon, and my B.S. from Kwangwoon University (2021).\n\nMy work covers the full robot stack: SLAM, motion planning, and mission-level decision making, deployed on real hardware outdoors. I am particularly interested in legged robot locomotion, **reinforcement learning**, and **system identification** to close the sim-to-real gap."
+  bio:         "I am the Director of the Robot Lab at [Korea Robot Manufacturing (KRM)](https://www.krm.co.kr/), where I lead research on **autonomous navigation** and **learning-based locomotion** for **quadruped robots**. I am also a Ph.D. student in Computer Science and Engineering at Korea University. I received my M.S. in Robotics from KAIST (2023) at the [SGVR lab](https://sgvr.kaist.ac.kr/) under Prof. Sung-Eui Yoon, and my B.S. from Kwangwoon University (2021).\n\nMy work covers the full robot stack: SLAM, motion planning, mission-level decision making, and RL locomotion, deployed on real hardware. Recent work keeps a quadruped walking after a whole leg loses actuation. I am particularly interested in legged robot locomotion, reinforcement learning, and system identification to close the sim-to-real gap."
   links:
     scholar:  "https://scholar.google.com/citations?hl=en&user=gIG200oAAAAJ"
     github:   "https://github.com/mqjinwon"

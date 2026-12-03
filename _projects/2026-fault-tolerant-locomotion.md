@@ -6,7 +6,7 @@ thumb: "/assets/img/projects/fault-tolerant-locomotion.jpg"
 links:
   paper: "https://drive.google.com/file/d/10NrF4_E2B6ElrlJkU_043L52fEDQXE7Q/preview"
   code: ""
-  video: ""
+  video: "https://youtu.be/bgb6qVI0pCg"
 ---
 
 ## Overview
@@ -56,10 +56,6 @@ Simulation, 0.5 m/s forward command. The front-left leg (red) has no actuation f
 
 ## Hardware
 
-On FuRO, the front-left leg loses actuation while its joint sensing stays live (Sense-OK). DreamWaQ controls the healthy robot, and the controller switches to F-FAE after the cutoff. The robot keeps a short limp gait on flat indoor ground.
-
-![FuRO walking on three legs after the front-left leg loses actuation](/assets/img/projects/fault-tolerant-locomotion.jpg)
-FuRO after the front-left actuation cutoff
-{: .caption}
+On FuRO, the front-left leg loses actuation while its joint sensing stays live (Sense-OK). DreamWaQ controls the healthy robot, and the controller switches to F-FAE after the cutoff. The robot keeps a short limp gait on flat indoor ground, as the video at the top of this page shows.
 
 Outdoor rough terrain and a hardware comparison with N-MLP are future work.

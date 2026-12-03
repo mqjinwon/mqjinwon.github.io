@@ -5,6 +5,7 @@ description: "RL locomotion that keeps a quadruped walking after one leg loses a
 thumb: "/assets/img/projects/fault-tolerant-locomotion.jpg"
 links:
   paper: "https://drive.google.com/file/d/10NrF4_E2B6ElrlJkU_043L52fEDQXE7Q/preview"
+  paper_label: "Preprint"
   code: ""
   video: "https://youtu.be/bgb6qVI0pCg"
 ---
@@ -13,7 +14,7 @@ links:
 
 A quadruped on military rough terrain can lose a whole leg: all three joints stop producing torque. The joint encoders on that leg may still report live values (Sense-OK) or freeze at their last reading (Sense-Dead). This work tests whether mixing failures into ordinary RL training, with no failure curriculum, is enough to keep the robot walking.
 
-Published in the Journal of the Military Robotics Society, Vol. 5, No. 4, 2026. Jinwon Kim, Chanwoo Park, and Jungbeom Lee (corresponding author).
+Accepted to the Journal of the Military Robotics Society (to appear). Jinwon Kim, Chanwoo Park, and Jungbeom Lee (corresponding author). The linked PDF is the accepted manuscript, archived before the journal issue is published.
 
 ## Method
 

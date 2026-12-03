@@ -1,6 +1,6 @@
 {% assign l = include.links %}
 <div class="link-buttons">
-  {% if l.paper   and l.paper   != "" %}<a href="{{ l.paper }}" target="_blank" rel="noopener"><i class="fa-regular fa-file-lines"></i> Paper</a>{% endif %}
+  {% if l.paper   and l.paper   != "" %}<a href="{{ l.paper }}" target="_blank" rel="noopener"><i class="fa-regular fa-file-lines"></i> {{ l.paper_label | default: "Paper" }}</a>{% endif %}
   {% if l.video   and l.video   != "" %}<a href="{{ l.video }}" target="_blank" rel="noopener"><i class="fa-brands fa-youtube"></i> Video</a>{% endif %}
   {% if l.code    and l.code    != "" %}<a href="{{ l.code }}" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>{% endif %}
   {% if l.project and l.project != "" %}<a href="{{ l.project | relative_url }}"><i class="fa-solid fa-arrow-right"></i> Project</a>{% endif %}

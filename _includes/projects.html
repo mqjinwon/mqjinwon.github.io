@@ -7,12 +7,12 @@
       {% if project.thumb and project.thumb != "" %}
         <img class="project-thumb" src="{{ project.thumb | relative_url }}" alt="{{ project.title }}">
       {% else %}
-        <div class="project-thumb"></div>
+        <div class="project-thumb" aria-hidden="true"></div>
       {% endif %}
       <div class="project-body">
         <div class="project-title-row">
           <span class="project-title">{{ project.title }}</span>
-          <span class="project-date">{{ project.date | date: "%Y.%m" }}</span>
+          <span class="project-date mono">{{ project.date | date: "%Y.%m" }}</span>
         </div>
         <div class="project-desc">{{ project.description }}</div>
       </div>

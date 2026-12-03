@@ -1,6 +1,6 @@
 # Site
 title: "Jinwon Kim"
-url: "https://mqjinwon.github.io"
+url: "https://mqjinwon.com"
 baseurl: ""
 
 # Author
@@ -10,7 +10,7 @@ author:
   institution: "Korea Robot Manufacturing"
   location:    "Seoul, South Korea"
   email:       "mqjinwon@gmail.com"
-  bio:         "I am a Research Engineer and *Team Lead* of the Robot Intelligence Team at [Korea Robot Manufacturing (KRM)](https://www.krm.co.kr/), building **autonomous navigation** and AI systems for **quadruped robots**. I got my M.S. in Robotics from **KAIST** (2023) at the [SGVR lab](https://sgvr.kaist.ac.kr/) under Prof. Sung-Eui Yoon, and my B.S. from Kwangwoon University (2021).\n\nMy work covers the full robot stack — **SLAM**, **motion planning**, and mission-level decision making — deployed on real hardware in outdoor environments. I am particularly interested in **legged robot locomotion**, **reinforcement learning**, and **system identification** for closing the sim-to-real gap."
+  bio:         "I am a Research Engineer at [Korea Robot Manufacturing (KRM)](https://www.krm.co.kr/), where I work on autonomous navigation and learning-based locomotion for quadruped robots. In January 2027 I will start as Director of the KRM Robot Lab. I am also a Ph.D. student in Computer Science and Engineering at Korea University, in the [Vision & AI Lab](https://visionai.korea.ac.kr/). I received my M.S. in Robotics from KAIST (2023) at the [SGVR lab](https://sgvr.kaist.ac.kr/) under Prof. Sung-Eui Yoon, and my B.S. from Kwangwoon University (2021).\n\nI have worked across the robot stack, from SLAM and motion planning to mission-level decisions and RL locomotion, and most of it runs on real robots. My current interests are full-stack autonomous navigation that holds up in the field, and reinforcement learning for a wide range of robot skills, with system identification to carry them from simulation to hardware."
   links:
     scholar:  "https://scholar.google.com/citations?hl=en&user=gIG200oAAAAJ"
     github:   "https://github.com/mqjinwon"
@@ -46,3 +46,4 @@ exclude:
   - Gemfile.lock
   - README.md
   - node_modules/
+  - docs/

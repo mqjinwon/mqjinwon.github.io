@@ -1,15 +1,19 @@
 :root {
-  --color-nav: #111535;
-  --color-primary: #1971c2;
-  --color-text: #222222;
-  --color-text-secondary: #555555;
-  --color-text-tertiary: #666666;
-  --color-muted: #868e96;
-  --color-venue: #c92a2a;
+  // Ink ramp: paper and ink, from unslop tokens.
+  --color-text: #171a2b;
+  --color-text-secondary: #4b5565;
+  --color-muted: #6b7487;
+  --color-accent: #111535;
+  --color-accent-line: rgba(17, 21, 53, 0.3);
   --color-bg: #ffffff;
-  --color-border: #e8e8e8;
-  --color-card-bg: #ffffff;
-  --color-thumb-bg: #ffffff;
+  --color-raised: #f4f5f8;
+  --color-border: rgba(23, 26, 43, 0.08);
+  --color-border-strong: rgba(23, 26, 43, 0.2);
   --color-video-bg: #000000;
-  --color-thumb-placeholder: #dee2e6;
+
+  --font-sans: "IBM Plex Sans", "IBM Plex Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur: 150ms;
 }

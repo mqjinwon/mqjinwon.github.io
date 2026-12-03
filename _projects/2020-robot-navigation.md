@@ -1,7 +1,7 @@
 ---
 title: "Robot Navigation"
 date: 2020-06-01
-description: "Implementation of classical navigation algorithms including Voronoi diagram, A*, Monte Carlo Localization, and potential fields."
+description: "Classical mobile-robot navigation from scratch: Voronoi roadmaps, A*, potential fields and Monte Carlo Localization."
 thumb: "/assets/img/projects/robot-navigation.jpg"
 links:
   paper: ""
@@ -11,11 +11,8 @@ links:
 
 ## Overview
 
-Implementation of a suite of robot navigation algorithms for autonomous mobile robot operation.
+My own implementations of the classical navigation pipeline for a mobile robot.
 
-## Methods
+## Method
 
-- **Path Planning**: Voronoi diagram & A* algorithm
-- **Motion Model**: Odometry-based motion estimation
-- **Obstacle Avoidance**: Potential field method
-- **Localization**: Monte Carlo Localization (MCL / Particle Filter)
+A* searches a Voronoi roadmap for the global path. A potential field steers around obstacles on the way. The robot localizes with Monte Carlo Localization, a particle filter that uses an odometry motion model.

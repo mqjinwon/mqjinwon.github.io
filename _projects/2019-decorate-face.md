@@ -1,7 +1,7 @@
 ---
 title: "Decorate Face"
 date: 2019-09-01
-description: "Real-time face decoration application using OpenCV — overlay images and GIF animations on video feed."
+description: "Real-time face decoration application using OpenCV that overlays images and GIF animations on a video feed."
 thumb: "/assets/img/projects/decorate-face.jpg"
 links:
   paper: ""
@@ -11,10 +11,8 @@ links:
 
 ## Overview
 
-A facial decoration application inspired by the SNOW app, enabling real-time overlay of images and animated GIFs onto video feeds.
+A small SNOW-style app: it finds faces in a live video and draws stickers and animated GIFs on them.
 
 ## Method
 
-- **Framework**: OpenCV + MFC (Microsoft Foundation Classes)
-- Real-time face detection and tracking
-- GIF animation integration and image overlay
+OpenCV detects and tracks the face in each frame, and the app places the overlay at the tracked position. The UI is MFC.

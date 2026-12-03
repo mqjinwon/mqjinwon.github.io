@@ -1,45 +1,37 @@
 <div class="profile-section">
   <div class="profile-block">
-    <div class="profile-photo-wrap">
-      <img
-        class="profile-photo"
-        src="{{ '/assets/img/profile.jpg' | relative_url }}"
-        alt="{{ site.author.name }}"
-        onerror="this.style.visibility='hidden'"
-      >
-    </div>
+    <img
+      class="profile-photo"
+      src="{{ '/assets/img/profile.jpg' | relative_url }}"
+      alt="{{ site.author.name }}"
+      width="128" height="128"
+    >
     <div class="profile-info">
       <h1>{{ site.author.name }}</h1>
-      <div class="profile-title">{{ site.author.title }}</div>
-      <div class="profile-institution">{{ site.author.institution }}</div>
+      <div class="profile-role">{{ site.author.title }}, {{ site.author.institution }}</div>
       {% if site.author.email %}
-        <div class="profile-email">{{ site.author.email }}</div>
+        <a class="profile-email mono" href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
       {% endif %}
 
       <div class="profile-icon-links">
         {% if site.author.links.scholar %}
-          <a href="{{ site.author.links.scholar }}" target="_blank" title="Google Scholar">
+          <a href="{{ site.author.links.scholar }}" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar">
             <i class="ai ai-google-scholar"></i>
           </a>
         {% endif %}
         {% if site.author.links.github %}
-          <a href="{{ site.author.links.github }}" target="_blank" title="GitHub">
+          <a href="{{ site.author.links.github }}" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub">
             <i class="fa-brands fa-github"></i>
           </a>
         {% endif %}
         {% if site.author.links.linkedin %}
-          <a href="{{ site.author.links.linkedin }}" target="_blank" title="LinkedIn">
+          <a href="{{ site.author.links.linkedin }}" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
             <i class="fa-brands fa-linkedin"></i>
           </a>
         {% endif %}
       </div>
-
     </div>
   </div>
 
   <div class="profile-bio">{{ site.author.bio | markdownify }}</div>
-  <div class="profile-bio">
-    A local tool on my own computers reads my Google account, including Gmail, Calendar, Drive, and Tasks, to prepare my notes. It does not sell or share that data.
-    <a href="{{ '/privacy/' | relative_url }}">Privacy</a>.
-  </div>
 </div>

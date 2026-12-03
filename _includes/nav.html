@@ -5,9 +5,9 @@
       <a href="{{ '/' | relative_url }}#publications">Publications</a>
       <a href="{{ '/' | relative_url }}#projects">Projects</a>
       <a href="{{ '/' | relative_url }}#awards">Awards</a>
-      <a href="https://mqjinwon.github.io/blogs" target="_blank">Blog</a>
+      <a href="{{ '/blogs/' | relative_url }}">Blog</a>
       {% if site.author.links.cv %}
-        <a href="{{ site.author.links.cv }}" target="_blank">CV</a>
+        <a href="{{ site.author.links.cv }}" target="_blank" rel="noopener">CV</a>
       {% endif %}
     </div>
   </div>

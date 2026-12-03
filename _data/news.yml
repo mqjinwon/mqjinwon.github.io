@@ -1,26 +1,38 @@
+- date: "2026.09"
+  hidden: false
+  text: "Paper accepted at **J. Military Robotics Society** (to appear): [Failure-mixed RL for quadruped locomotion under whole-leg actuation loss](/projects/2026-fault-tolerant-locomotion/)."
+
 - date: "2026.02"
   hidden: false
-  text: "Paper accepted at **KROC 2026** — Urban autonomous robot navigation via natural-language route instructions and VLM-based situation understanding. (Corresponding Author)"
+  text: "Paper accepted at **KROC 2026**: urban robot navigation from natural-language route instructions, with a VLM that watches for hazards (corresponding author)."
+
+- date: "2026.12"
+  hidden: false
+  text: "Named Director of the **Robot Lab** at KRM, starting January 2027."
 
 - date: "2025.11"
   hidden: false
-  text: "Paper accepted at **ICCAS 2025** — ATBT: Adaptive Topological Map-Based Behavior Tree for Quadruped Robots. (Corresponding Author)"
+  text: "Paper accepted at **ICCAS 2025**: ATBT, an adaptive topological-map behavior tree for quadruped robots (corresponding author)."
+
+- date: "2025.09"
+  hidden: false
+  text: "Started a Ph.D. in Computer Science and Engineering at **Korea University**, in the [Vision & AI Lab](https://visionai.korea.ac.kr/)."
 
 - date: "2024.11"
   hidden: false
-  text: "**우수포스터상** at 국방로봇학회 제4회 학술대회 — 사족보행로봇을 활용한 통신 지연없는 지하 자율정찰 기술 연구."
+  text: "**Best Poster Award** at the 4th Military Robotics Society Conference: delay-free underground reconnaissance with a quadruped robot."
 
 - date: "2024.09"
   hidden: false
-  text: "**최우수상** at 2024 국방부장관배 드론봇챌린지 감시정찰분야 — 통신음영지역에서의 사족보행로봇 자율탐사."
+  text: "**First Prize** in Surveillance and Reconnaissance at the 2024 Dronebot Challenge (Ministry of National Defense): autonomous quadruped exploration in communication-denied areas."
 
 - date: "2023.08"
   hidden: false
-  text: "**최우수상** at 2023 국방부장관배 드론봇챌린지 감시정찰분야 — 원격조종을 통한 사족보행 운용 가능성 검증."
+  text: "**First Prize** in Surveillance and Reconnaissance at the 2023 Dronebot Challenge (Ministry of National Defense): field trials of a teleoperated quadruped."
 
 - date: "2023.05"
   hidden: false
-  text: "Joined **Korea Robot Manufacturing (KRM)** as Research Engineer, building full-stack autonomous navigation systems for the quadruped robot V60."
+  text: "Joined **Korea Robot Manufacturing (KRM)** as Research Engineer, building full-stack autonomous navigation for the Vision 60 quadruped robot."
 
 - date: "2023.02"
   hidden: false
@@ -28,7 +40,7 @@
 
 - date: "2022.10"
   hidden: true
-  text: "Paper accepted at **ICCAS 2022** — Collision-backpropagation based obstacle avoidance method for a legged robot."
+  text: "Paper accepted at **ICCAS 2022**: Collision-backpropagation based obstacle avoidance method for a legged robot."
 
 - date: "2019.06"
   hidden: true

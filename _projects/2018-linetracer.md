@@ -11,12 +11,8 @@ links:
 
 ## Overview
 
-An embedded systems project implementing an autonomous line-following robot.
+An embedded line-following robot built on an ATmega128.
 
 ## Method
 
-- **MCU**: ATmega128
-- **Sensing**: 8-channel IR sensor array (ADC values normalized)
-- **Control**: PD control (Kp=0.43, Kd=0.4) for smooth line tracking
-- **Actuation**: Differential PWM motor control
-- Calibration mode + active line-tracking mode
+An 8-channel IR array reads the line, and the ADC values are normalized after a calibration run. A PD controller (Kp = 0.43, Kd = 0.4) turns the line offset into differential PWM for the two motors.

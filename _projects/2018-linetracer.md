@@ -19,4 +19,4 @@ An embedded systems project implementing an autonomous line-following robot.
 - **Sensing**: 8-channel IR sensor array (ADC values normalized)
 - **Control**: PD control (Kp=0.43, Kd=0.4) for smooth line tracking
 - **Actuation**: Differential PWM motor control
-- Calibration mode + active line-tracking mode
+- **Modes**: Calibration and active line tracking

@@ -38,7 +38,7 @@
   thumb: "/assets/img/pub/iccas2025.gif"
   links:
     paper: "https://ieeexplore.ieee.org/abstract/document/11301131"
-    video: "https://youtu.be/Q45S122xe1w?si=FqA8b1V5Dr9DKHiR"
+    video: "https://youtu.be/Q45S122xe1w"
     code: ""
     project: ""
   hidden: false
@@ -75,7 +75,7 @@
   hidden: true
 
 - title: "Collision-backpropagation based obstacle avoidance method for a legged robot expressed as a simplified dynamics model"
-  authors: "**Jinwon Kim**, Heechan Shin, S. Yoon*"
+  authors: "**Jinwon Kim**, Heechan Shin, Sung-Eui Yoon*"
   venue: "ICCAS 2022"
   year: 2022
   month: 11

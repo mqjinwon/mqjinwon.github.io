@@ -1,7 +1,7 @@
 ---
 title: "Decorate Face"
 date: 2019-09-01
-description: "Real-time face decoration application using OpenCV — overlay images and GIF animations on video feed."
+description: "Real-time face decoration application using OpenCV that overlays images and GIF animations on a video feed."
 thumb: "/assets/img/projects/decorate-face.jpg"
 links:
   paper: ""

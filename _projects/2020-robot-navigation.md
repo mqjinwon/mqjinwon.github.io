@@ -13,7 +13,7 @@ links:
 
 Implementation of a suite of robot navigation algorithms for autonomous mobile robot operation.
 
-## Methods
+## Method
 
 - **Path Planning**: Voronoi diagram & A* algorithm
 - **Motion Model**: Odometry-based motion estimation

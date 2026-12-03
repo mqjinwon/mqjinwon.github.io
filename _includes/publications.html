@@ -26,8 +26,9 @@
             {{ pub.title }}
           {% endif %}
         </div>
+        {% if pub.title_ko %}<div class="pub-title-ko" lang="ko">{{ pub.title_ko }}</div>{% endif %}
         <div class="pub-authors">{{ pub.authors | markdownify | remove: '<p>' | remove: '</p>' }}</div>
-        <div class="pub-venue mono">{{ pub.venue }}</div>
+        <div class="pub-venue mono">{{ pub.venue }}{% if pub.title_ko %} · in Korean{% endif %}</div>
         {% include link-buttons.html links=pub.links %}
       </div>
     </li>

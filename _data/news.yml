@@ -20,15 +20,15 @@
 
 - date: "2024.11"
   hidden: false
-  text: "**우수포스터상** at 국방로봇학회 제4회 학술대회: 사족보행로봇을 활용한 통신 지연없는 지하 자율정찰 기술 연구."
+  text: "**Best Poster Award** at the 4th Military Robotics Society Conference: delay-free underground reconnaissance with a quadruped robot."
 
 - date: "2024.09"
   hidden: false
-  text: "**최우수상** at 2024 국방부장관배 드론봇챌린지 감시정찰분야: 통신음영지역에서의 사족보행로봇 자율탐사."
+  text: "**First Prize** in Surveillance and Reconnaissance at the 2024 Dronebot Challenge (Ministry of National Defense): autonomous quadruped exploration in communication-denied areas."
 
 - date: "2023.08"
   hidden: false
-  text: "**최우수상** at 2023 국방부장관배 드론봇챌린지 감시정찰분야: 원격조종을 통한 사족보행 운용 가능성 검증."
+  text: "**First Prize** in Surveillance and Reconnaissance at the 2023 Dronebot Challenge (Ministry of National Defense): feasibility of teleoperated quadruped robot operation."
 
 - date: "2023.05"
   hidden: false

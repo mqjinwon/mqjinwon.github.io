@@ -6,11 +6,11 @@ baseurl: ""
 # Author
 author:
   name:        "Jinwon Kim"
-  title:       "Director of the Robot Lab"
+  title:       "Research Engineer"
   institution: "Korea Robot Manufacturing"
   location:    "Seoul, South Korea"
   email:       "mqjinwon@gmail.com"
-  bio:         "I am the Director of the Robot Lab at [Korea Robot Manufacturing (KRM)](https://www.krm.co.kr/), where I lead research on **autonomous navigation** and **learning-based locomotion** for **quadruped robots**. I am also a Ph.D. student in Computer Science and Engineering at Korea University. I received my M.S. in Robotics from KAIST (2023) at the [SGVR lab](https://sgvr.kaist.ac.kr/) under Prof. Sung-Eui Yoon, and my B.S. from Kwangwoon University (2021).\n\nMy work covers the full robot stack: SLAM, motion planning, mission-level decision making, and RL locomotion, deployed on real hardware. Recent work keeps a quadruped walking after a whole leg loses actuation. I am particularly interested in legged robot locomotion, reinforcement learning, and system identification to close the sim-to-real gap."
+  bio:         "I am a Research Engineer at [Korea Robot Manufacturing (KRM)](https://www.krm.co.kr/), working on **autonomous navigation** and **learning-based locomotion** for **quadruped robots**. In January 2027 I become Director of the KRM Robot Lab. I am also a Ph.D. student in Computer Science and Engineering at Korea University. I received my M.S. in Robotics from KAIST (2023) at the [SGVR lab](https://sgvr.kaist.ac.kr/) under Prof. Sung-Eui Yoon, and my B.S. from Kwangwoon University (2021).\n\nMy work covers the full robot stack: SLAM, motion planning, mission-level decision making, and RL locomotion, deployed on real hardware. Recent work keeps a quadruped walking after a whole leg loses actuation. I am particularly interested in legged robot locomotion, reinforcement learning, and system identification to close the sim-to-real gap."
   links:
     scholar:  "https://scholar.google.com/citations?hl=en&user=gIG200oAAAAJ"
     github:   "https://github.com/mqjinwon"

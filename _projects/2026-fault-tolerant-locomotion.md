@@ -57,6 +57,6 @@ Simulation, 0.5 m/s forward command. The front-left leg (red) has no actuation f
 
 ## Hardware
 
-On FuRO, the front-left leg loses actuation while its joint sensing stays live (Sense-OK). DreamWaQ controls the healthy robot, and the controller switches to F-FAE after the cutoff. The robot keeps a short limp gait on flat indoor ground, as the video at the top of this page shows.
+On FuRO, the front-left leg loses actuation while its joint sensing stays live (Sense-OK). DreamWaQ controls the healthy robot, and the controller switches to F-FAE after the cutoff. The robot limps on for a short run on flat indoor ground; the video at the top shows it.
 
 Outdoor rough terrain and a hardware comparison with N-MLP are future work.

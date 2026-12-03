@@ -11,10 +11,8 @@ links:
 
 ## Overview
 
-A facial decoration application inspired by the SNOW app, enabling real-time overlay of images and animated GIFs onto video feeds.
+A small SNOW-style app: it finds faces in a live video and draws stickers and animated GIFs on them.
 
 ## Method
 
-- **Framework**: OpenCV + MFC (Microsoft Foundation Classes)
-- Real-time face detection and tracking
-- GIF animation integration and image overlay
+OpenCV detects and tracks the face in each frame, and the app places the overlay at the tracked position. The UI is MFC.

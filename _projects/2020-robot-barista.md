@@ -11,10 +11,8 @@ links:
 
 ## Overview
 
-A robotic system that automates drip coffee preparation using a 4-DoF manipulator and computer vision.
+A 4-DoF arm that pours water for drip coffee.
 
 ## Method
 
-- **Hardware**: Cortex-M4 embedded board for stepper motor control
-- **Perception**: YOLO-v3 for target position detection and recognition
-- **Task**: Automated water supply for drip coffee brewing
+YOLO-v3 finds the cup and gives its position. A Cortex-M4 board drives the stepper motors that pour water into the dripper.
